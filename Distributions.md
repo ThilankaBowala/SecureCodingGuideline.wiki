@@ -1,6 +1,6 @@
 Please find the plugin distributions on this page.
 
-0.0.5     
+[0.0.5](https://drive.google.com/file/d/1M3VMHuS9QG0s1-iqatigFJAhevZj1M1H/view?usp=sharing)     
 Compatibility Range: 222—222.*     
 Date: Mar 21, 2024     
 Size: 11.92 MB
