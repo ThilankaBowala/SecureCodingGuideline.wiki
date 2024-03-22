@@ -11,6 +11,7 @@ Welcome to the SecureCodingGuideline wiki!
 4. Write your custom secure coding rules in AIML and place your rules set here, as '.aiml' files.
 
 > Please refer to the example project [here](https://github.com/ThilankaBowala/HelloWorld)
+
 Please refer to the [example secure coding rules written for this project](https://github.com/ThilankaBowala/HelloWorld/tree/master/.idea/SecureCodingGuidelines/aiml) 
 
 5. The plugin would detect any violations of your custom secure coding rules on the fly in your IDE, **while you type**. 
