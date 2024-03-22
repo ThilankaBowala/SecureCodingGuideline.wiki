@@ -11,6 +11,5 @@ Date: Mar 09, 2024
 Size: 11.92 MB
 
 
-***
 
 How to install using plugin distributions: [https://github.com/ThilankaBowala/SecureCodingGuideline/wiki/Install-using-plugin-distributions](https://github.com/ThilankaBowala/SecureCodingGuideline/wiki/Install-using-plugin-distributions)
